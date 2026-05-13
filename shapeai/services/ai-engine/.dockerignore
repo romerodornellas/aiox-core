@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.jpg
+*.jpeg
+*.png
+*.webp
+debug_*.py
+.gitignore
